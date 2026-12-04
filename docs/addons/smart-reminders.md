@@ -1,6 +1,6 @@
 ---
 title: Smart Reminders & Late Fees (Pro addon)
-description: Multi-step automated payment chase. Configure Day 0 → +3 → +7 → +14 reminders, auto-apply late fees after N days, and offer early-payment discounts. Single highest cash-flow ROI feature.
+description: Multi-step automated payment chasing. Configure Day 0, +3, +7 and +14 reminders, apply late fees after N days, and offer early-payment discounts.
 ---
 
 <div class="doc-pro-callout" role="note">

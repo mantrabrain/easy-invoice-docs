@@ -1,6 +1,6 @@
 ---
-title: Expense Tracking & Reimbursable Items (Pro addon)
-description: Log billable expenses with receipts, apply markup, and convert selected expenses into a draft invoice in one click. The Time Tracking pattern, for everything that isn't billable hours.
+title: Expense Tracking & Reimbursables
+description: Log billable expenses with receipts, apply markup, and convert selected expenses into a draft invoice in one click — the Time Tracking pattern, for costs.
 ---
 
 <div class="doc-pro-callout" role="note">

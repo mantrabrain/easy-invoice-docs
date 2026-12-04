@@ -1,6 +1,6 @@
 ---
 title: Pro features overview
-description: A guided tour of every Easy Invoice Pro module — gateways, recurring billing, partial payments, deposits, item library, template builder, custom permalinks, PDF & email enhancements, privacy & access.
+description: "A guided tour of every Easy Invoice Pro module: gateways, recurring billing, partial payments, deposits, item library, template builder, PDF and email."
 ---
 
 <div class="doc-pro-callout" role="note">

@@ -1,6 +1,6 @@
 ---
 title: Quote E-Signatures (Pro addon)
-description: Accepting a quote means signing it — a drawn signature with the signer's name, time and connection details, printed on the quote, its PDF and the invoice made from it.
+description: "Accepting a quote means signing it: a drawn signature with the signer's name, time and connection details, printed on the quote, its PDF and the resulting invoice."
 ---
 
 <div class="doc-pro-callout" role="note">

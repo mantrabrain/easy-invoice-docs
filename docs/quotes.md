@@ -1,6 +1,6 @@
 ---
 title: Quotes / Estimates — step-by-step
-description: Send quotes (estimates), let clients accept or decline online, and one-click convert to an invoice. Field-by-field guide with every form input and the why behind each setting.
+description: Send quotes, let clients accept or decline online, and convert to an invoice in one click. A field-by-field guide to every form input and the why behind it.
 ---
 
 # Quotes / Estimates — step-by-step for first-time users

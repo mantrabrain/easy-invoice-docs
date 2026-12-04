@@ -1,6 +1,6 @@
 ---
 title: Time Tracking & Project Billing (Pro addon)
-description: Log billable time against clients & projects, then convert tracked time into invoice line items with one click. Replaces standalone time-trackers for freelancers and agencies.
+description: Log billable time against clients and projects, then convert tracked time into invoice line items in one click. Replaces a standalone time-tracker.
 ---
 
 <div class="doc-pro-callout" role="note">

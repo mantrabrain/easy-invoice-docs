@@ -1,6 +1,6 @@
 ---
 title: Recurring & Subscription invoices (Pro)
-description: Automatic recurring invoices and subscription billing in Easy Invoice Pro — set the frequency, let WordPress cron generate new invoices, optionally auto-send, with pause / resume / cancel.
+description: "Automatic recurring invoices and subscription billing in Easy Invoice Pro: set the frequency, let cron generate invoices, auto-send, pause, resume or cancel."
 ---
 
 <div class="doc-pro-callout" role="note">

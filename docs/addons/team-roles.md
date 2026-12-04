@@ -1,6 +1,6 @@
 ---
 title: Team Members & Audit Log (Pro addon)
-description: Add Easy Invoice roles (Manager / Accountant / Sales / Viewer) with granular permissions, plus a searchable audit log of every meaningful action. Critical for multi-person agencies and accounting handoffs.
+description: Add Easy Invoice roles (Manager, Accountant, Sales, Viewer) with granular permissions, plus a searchable audit log of every meaningful action.
 ---
 
 <div class="doc-pro-callout" role="note">

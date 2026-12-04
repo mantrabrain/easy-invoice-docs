@@ -1,6 +1,6 @@
 ---
-title: Invoices — create, send, and get paid (step by step)
-description: Beginner-friendly walkthrough of creating, sending, and reconciling invoices in Easy Invoice — every field explained, the why behind each input, and the full flow from Add New to Paid.
+title: Invoices — create, send and get paid
+description: "A beginner-friendly walkthrough of creating, sending and reconciling invoices in Easy Invoice: every field explained, and the full flow from Add New to Paid."
 ---
 
 # Invoices — step-by-step for first-time users

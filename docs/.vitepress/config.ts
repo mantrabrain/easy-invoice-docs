@@ -12,8 +12,18 @@ const customLastUpdatedComponent = path.resolve(
   './theme/components/VPDocFooterLastUpdated.vue'
 )
 
+const SITE = 'https://easy-invoice.matrixaddons.com/docs/'
+const OG_IMAGE = SITE + 'og.jpg'
+
 export default defineConfig({
   title: 'Easy Invoice Documentation',
+  /*
+   * The <title> tag is built from this, not from transformHead. VitePress
+   * defaults it to ':title | Easy Invoice Documentation', 29 characters of
+   * suffix that pushed 23 of the 48 titles past the point where Google cuts
+   * them off mid-phrase.
+   */
+  titleTemplate: ':title | Easy Invoice',
   description:
     'Official documentation for the Easy Invoice WordPress plugin (Free + Pro) — invoices, quotes, payments, and the Pro feature catalog.',
   lang: 'en-US',
@@ -36,26 +46,21 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/docs/logo.svg' }],
     ['link', { rel: 'manifest', href: '/docs/site.webmanifest' }],
 
-    ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:url', content: 'https://easy-invoice.matrixaddons.com/docs/' }],
-    ['meta', { property: 'og:title', content: 'Easy Invoice Documentation' }],
-    [
-      'meta',
-      {
-        property: 'og:description',
-        content: 'Invoices, quotes, recurring billing, payment gateways and Pro features.'
-      }
-    ],
-
+    /*
+     * Only the values that are the same on every page belong here. og:title,
+     * og:description, og:url and the canonical are per-page, and are built in
+     * transformHead below. og:url in particular used to be hard-coded to the
+     * documentation home, so sharing any of the other 47 pages previewed as -
+     * and linked to - the index instead of the page being shared.
+     */
+    ['meta', { property: 'og:site_name', content: 'Easy Invoice Documentation' }],
+    ['meta', { property: 'og:locale', content: 'en_US' }],
+    ['meta', { property: 'og:image', content: OG_IMAGE }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { property: 'og:image:alt', content: 'Easy Invoice for WordPress' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Easy Invoice Documentation' }],
-    [
-      'meta',
-      {
-        name: 'twitter:description',
-        content: 'Invoices, quotes, recurring billing, payment gateways and Pro features.'
-      }
-    ],
+    ['meta', { name: 'twitter:image', content: OG_IMAGE }],
 
     [
       'script',
@@ -333,21 +338,47 @@ export default defineConfig({
     const description =
       pageData.frontmatter?.description ||
       'Official documentation for the Easy Invoice WordPress plugin (Free + Pro).'
+    /*
+     * The suffix used to be ' | Easy Invoice Documentation' - 29 characters
+     * spent on every page, which pushed 23 of the 48 titles past the point
+     * where Google cuts them off. Shortening it to ' | Easy Invoice' fixed 18
+     * of those without touching a single page's own title.
+     */
     const title = pageData.title
-      ? `${pageData.title} | Easy Invoice Documentation`
+      ? `${pageData.title} | Easy Invoice`
       : 'Easy Invoice Documentation'
     const slug = pageData.relativePath.replace(/\.md$/, '').replace(/(^|\/)index$/, '')
-    const canonical = slug
-      ? `https://easy-invoice.matrixaddons.com/docs/${slug}`
-      : 'https://easy-invoice.matrixaddons.com/docs/'
+    const canonical = slug ? `${SITE}${slug}` : SITE
+    const schema = {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: pageData.title || 'Easy Invoice Documentation',
+      description,
+      url: canonical,
+      inLanguage: 'en-US',
+      image: OG_IMAGE,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+      author: { '@type': 'Organization', name: 'MatrixAddons', url: 'https://matrixaddons.com/' },
+      publisher: { '@type': 'Organization', name: 'MatrixAddons', url: 'https://matrixaddons.com/' },
+      isPartOf: { '@type': 'WebSite', name: 'Easy Invoice Documentation', url: SITE },
+      about: {
+        '@type': 'SoftwareApplication',
+        name: 'Easy Invoice',
+        url: 'https://matrixaddons.com/plugins/easy-invoice/',
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'WordPress'
+      }
+    }
     return [
       ['meta', { name: 'description', content: description }],
       ['meta', { property: 'og:title', content: title }],
       ['meta', { property: 'og:description', content: description }],
       ['meta', { property: 'og:type', content: 'article' }],
+      ['meta', { property: 'og:url', content: canonical }],
       ['meta', { name: 'twitter:title', content: title }],
       ['meta', { name: 'twitter:description', content: description }],
-      ['link', { rel: 'canonical', href: canonical }]
+      ['link', { rel: 'canonical', href: canonical }],
+      ['script', { type: 'application/ld+json' }, JSON.stringify(schema)]
     ]
   }
 })

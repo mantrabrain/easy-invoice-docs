@@ -1,6 +1,6 @@
 ---
 title: Webhooks & Zapier Bridge (Pro addon)
-description: Stream Easy Invoice events (invoice.paid, quote.accepted, payment.recorded, etc.) to any URL. HMAC-SHA256 signed, async via cron, retried with exponential backoff, SSRF-protected. Works with Zapier "Catch Webhook", Make.com, n8n, or any custom endpoint.
+description: "Stream Easy Invoice events (invoice.paid, quote.accepted, payment.recorded) to any URL: HMAC-SHA256 signed, async via cron, retried with backoff, SSRF-protected."
 ---
 
 <div class="doc-pro-callout" role="note">

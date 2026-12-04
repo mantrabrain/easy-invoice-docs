@@ -1,6 +1,6 @@
 ---
 title: Client Portal (Pro addon)
-description: A branded self-service area where your clients view invoices, quotes, download PDFs, and accept or decline quotes — without an email exchange. Includes the Easy Invoice Account Gutenberg block.
+description: A branded self-service area where clients view invoices and quotes, download PDFs, and accept or decline quotes without an email exchange.
 ---
 
 <div class="doc-pro-callout" role="note">

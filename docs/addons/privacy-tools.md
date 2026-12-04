@@ -1,6 +1,6 @@
 ---
 title: Privacy & GDPR Tools (Pro addon)
-description: Wire Easy Invoice into WordPress's Personal Data Export and Erase tools, set an invoice data-retention policy, and auto-populate the privacy-policy boilerplate for client invoice and quote history.
+description: Wire Easy Invoice into WordPress's Personal Data Export and Erase tools, set an invoice retention policy, and fill in the privacy-policy boilerplate.
 ---
 
 <div class="doc-pro-callout" role="note">

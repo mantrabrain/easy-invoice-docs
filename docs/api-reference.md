@@ -1,6 +1,6 @@
 ---
 title: REST API, AJAX & webhooks
-description: Easy Invoice exposes an authenticated REST API at easy-invoice/v1 for invoices, quotes, clients and PDFs, uses admin-ajax.php for its own screens, and listens on gateway-specific webhook URLs (Stripe, Mollie, Square, Authorize.Net).
+description: Easy Invoice exposes an authenticated REST API at easy-invoice/v1 for invoices, quotes, clients and PDFs, and listens on gateway-specific webhook URLs.
 ---
 
 # REST API, AJAX & webhooks

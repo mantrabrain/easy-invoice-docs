@@ -1,6 +1,6 @@
 ---
 title: Importing from other plugins
-description: Move to Easy Invoice from Sliced Invoices or Sprout Invoices on the same site, or from FreshBooks, Wave, Zoho, Invoice Ninja and spreadsheets through CSV — numbers and dates kept, nothing duplicated.
+description: Move to Easy Invoice from Sliced Invoices or Sprout Invoices on the same site, or from FreshBooks, Wave, Zoho, Invoice Ninja and spreadsheets through CSV.
 ---
 
 # Importing from other plugins

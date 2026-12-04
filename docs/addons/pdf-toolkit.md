@@ -1,6 +1,6 @@
 ---
 title: PDF Toolkit (Pro addon)
-description: Customise every detail of your invoice and quote PDFs — watermarks (PAID / DRAFT / OVERDUE), custom headers, footers, color and font controls, and per-document branding.
+description: "Customise every detail of your invoice and quote PDFs: watermarks (PAID, DRAFT, OVERDUE), headers and footers, colour and font controls, per-document branding."
 ---
 
 <div class="doc-pro-callout" role="note">

@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: Easy Invoice Documentation
-description: Official documentation for the Easy Invoice WordPress plugin (Free + Pro).
+description: "Official documentation for the Easy Invoice WordPress plugin: installing it, raising invoices and quotes, taking payments, and every Pro addon explained."
 sidebar: true
 aside: false
 prev: false

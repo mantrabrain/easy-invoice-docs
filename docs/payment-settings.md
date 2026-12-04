@@ -1,6 +1,6 @@
 ---
 title: Payment gateways — step-by-step setup
-description: Connect every payment gateway supported by Easy Invoice — PayPal & Manual (Free) plus Stripe, Square, Authorize.Net, Mollie, Paystack, Bank Transfer, Cheque, Cash, and Moneris (Pro). Includes exact dashboard links, credential names, webhook URLs, and test-mode steps.
+description: "Connect every gateway Easy Invoice supports: PayPal and Manual free, plus Stripe, Square, Authorize.Net, Mollie, Paystack, Bank Transfer and Moneris in Pro."
 ---
 
 <div class="doc-pro-callout" role="note">

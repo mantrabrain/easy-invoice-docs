@@ -1,6 +1,6 @@
 ---
 title: Bulk Email & Export (Pro addon)
-description: Send and export hundreds of invoices, quotes, payments, or clients in one click. Bulk row actions on every list screen and an "Export All" button perfect for year-end accounting hand-offs.
+description: Send or export hundreds of invoices, quotes, payments or clients at once. Bulk row actions on every list screen, plus an Export All for year-end hand-offs.
 ---
 
 <div class="doc-pro-callout" role="note">

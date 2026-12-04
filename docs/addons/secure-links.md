@@ -1,5 +1,5 @@
 ---
-title: Secure Links for Invoices & Quotes (Pro addon)
+title: Secure Links for Invoices & Quotes
 description: Replace predictable invoice and quote URLs with signed, unguessable links that can expire automatically and restrict access to the correct client.
 ---
 

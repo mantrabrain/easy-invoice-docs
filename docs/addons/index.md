@@ -1,6 +1,6 @@
 ---
 title: Addons
-description: Easy Invoice Pro is addon-driven. The Personal tier is free with the Pro plugin (no license required); Professional and Agency tiers unlock additional addons with a license key.
+description: Easy Invoice Pro is addon-driven. The Personal tier comes free with the Pro plugin; Professional and Agency tiers unlock further addons with a licence key.
 ---
 
 # Addons

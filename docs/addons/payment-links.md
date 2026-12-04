@@ -1,6 +1,6 @@
 ---
 title: Payment Links & QR Codes (Pro addon)
-description: A link, or a QR code, that takes money for a fixed or open amount — an invoice is created for the payer on the spot, so everything else in Easy Invoice sees an ordinary payment.
+description: A link or QR code that takes money for a fixed or open amount. An invoice is created for the payer on the spot, so the rest of Easy Invoice sees an ordinary payment.
 ---
 
 <div class="doc-pro-callout" role="note">

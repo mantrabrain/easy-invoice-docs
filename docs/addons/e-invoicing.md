@@ -1,5 +1,5 @@
 ---
-title: E-Invoicing — Factur-X, ZUGFeRD and Peppol UBL (Pro addon)
+title: E-Invoicing — Factur-X, ZUGFeRD & Peppol
 description: Issue and read the structured electronic invoices now required across the EU — Factur-X and ZUGFeRD PDFs, and Peppol BIS 3.0 UBL.
 ---
 

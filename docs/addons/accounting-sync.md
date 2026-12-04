@@ -1,5 +1,5 @@
 ---
-title: Accounting Sync — QuickBooks / Xero / FreshBooks (Pro addon)
+title: Accounting Sync — QuickBooks, Xero & Co
 description: Two-way sync between Easy Invoice and your accounting platform. Invoices push out when created; payment status pulls back when reconciled there.
 ---
 

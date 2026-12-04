@@ -1,6 +1,6 @@
 ---
 title: Settings reference (every field)
-description: Field-by-field reference for every setting in Easy Invoice Free and Easy Invoice Pro — Company, Invoice, Quote, Currency, Tax, Payment, Email, Text labels, Advanced, Pro watermarks, partial payments, deposits, recurring, and subscriptions.
+description: "A field-by-field reference for every setting in Easy Invoice Free and Pro: company, invoice, quote, currency, tax, payment, email, labels and advanced."
 ---
 
 <div class="doc-pro-callout" role="note">

@@ -1,6 +1,6 @@
 ---
 title: White-Label & Brand Override (Pro addon)
-description: Rebrand Easy Invoice end-to-end — plugin name, admin menu label, sidebar logo, primary color, PDF / email footers, support URL. Hide every "Upgrade" prompt from end-clients. Required for agencies reselling Easy Invoice as a managed service.
+description: "Rebrand Easy Invoice end to end: plugin name, admin menu label, sidebar logo, primary colour, PDF and email footers, support URL. Hides every upgrade prompt."
 ---
 
 <div class="doc-pro-callout" role="note">

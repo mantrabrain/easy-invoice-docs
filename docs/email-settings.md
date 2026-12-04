@@ -1,6 +1,6 @@
 ---
 title: Email & notifications — every field explained
-description: Configure every email Easy Invoice sends — sender, reply-to, invoice/quote/payment notifications, and (Pro) automatic payment reminders. Full smart-tag reference and per-field "why".
+description: "Configure every email Easy Invoice sends: sender, reply-to, invoice, quote and payment notifications, and automatic payment reminders in Pro."
 ---
 
 # Email & notifications
