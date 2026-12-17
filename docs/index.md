@@ -225,7 +225,7 @@ next:
 > - **Professional** (5 sites) — adds Time Tracking &amp; Project Billing, Expense Tracking &amp; Reimbursables, and Smart Reminders &amp; Late Fees.
 > - **Agency** (unlimited sites) — adds White-Label &amp; Brand Override, Team Roles &amp; Audit Log, Webhooks &amp; Zapier Bridge, and Accounting Sync (QuickBooks / Xero / FreshBooks).
 >
-> Each tier is available as a **yearly subscription** (with first-year discount) or a one-time **Lifetime** purchase. See the [pricing page](https://matrixaddons.com/plugins/easy-invoice/#pricing) for current prices and the [License page](/license) inside the admin for the active variant on this install.
+> Each tier is available as a **yearly subscription** (with first-year discount) or a one-time **Lifetime** purchase. See the [pricing page](https://matrixaddons.com/plugins/easy-invoice/#pricing) for current prices and **Easy Invoice → License** inside your WordPress admin for the active variant on this install.
 
 ## Need help fast?
 

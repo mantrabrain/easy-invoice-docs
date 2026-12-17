@@ -136,6 +136,7 @@ export default defineConfig({
               { text: 'Quote Forms',                           link: '/addons/quote-forms' },
               { text: 'Quote E-Signatures',                    link: '/addons/quote-signatures' },
               { text: 'Payment Links & QR Codes',              link: '/addons/payment-links' },
+              { text: 'Payment Fees & Card Surcharges',        link: '/addons/payment-fees' },
               // Professional tier
               { text: 'Time Tracking & Project Billing',       link: '/addons/time-tracking' },
               { text: 'Expense Tracking & Reimbursables',      link: '/addons/expense-tracking' },
@@ -234,7 +235,8 @@ export default defineConfig({
           { text: 'Reports & Analytics',                   link: '/addons/reports' },
           { text: 'Quote Forms',                           link: '/addons/quote-forms' },
           { text: 'Quote E-Signatures',                    link: '/addons/quote-signatures' },
-          { text: 'Payment Links & QR Codes',              link: '/addons/payment-links' }
+          { text: 'Payment Links & QR Codes',              link: '/addons/payment-links' },
+          { text: 'Payment Fees & Card Surcharges',        link: '/addons/payment-fees' }
         ]
       },
       {
